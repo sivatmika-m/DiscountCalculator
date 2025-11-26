@@ -1,0 +1,9 @@
+import java.util.Scanner;
+public class Main{
+    public static void main(String[] args) {
+        String customerType = "PREMIUM";
+        double discount = customerType.equals("PREMIUM")? 20.0: 5.0;
+        System.out.println("Enter customer Type: " + customerType);
+        System.out.println("Discount: " + discount + "%");
+    }
+}
